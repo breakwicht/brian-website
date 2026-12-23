@@ -115,3 +115,72 @@ body.light-mode .site-footer {
   border-top-color: #cbd5e1;
   color: #64748b;
 }
+
+html {
+  scroll-behavior: smooth;
+}
+
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
+
+button,
+.pill,
+.project-card {
+  transition: transform 0.2s ease, border-color 0.2s ease, background-color 0.2s ease;
+}
+
+button {
+  cursor: pointer;
+}
+
+button:hover {
+  transform: translateY(-1px);
+  border-color: #61dafb;
+}
+
+button:active {
+  transform: scale(0.97);
+}
+
+button:focus-visible,
+a:focus-visible {
+  outline: 2px solid #61dafb;
+  outline-offset: 3px;
+}
+
+body,
+.about-box,
+.project-card,
+.contact-box,
+.pill {
+  transition: background-color 0.25s ease, color 0.25s ease, border-color 0.25s ease;
+}
+
+@media (max-width: 600px) {
+  body {
+    padding: 0 16px;
+  }
+
+  .theme-btn {
+    width: 100%;
+    text-align: center;
+  }
+
+  .project-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .about-box,
+  .contact-box,
+  .project-card {
+    padding: 16px;
+  }
+
+  .copy-status {
+    display: block;
+    margin: 8px 0 0;
+  }
+}
